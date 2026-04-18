@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Notification Feed</title>
+    <link rel="stylesheet" href="notification.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <div class="container">
+        <!-- Header Section -->
+        <header class="hero-section">
+            <p class="label">NOTIFICATIONS</p>
+            <h1>Stay updated on requests, helpers, and trust signals.</h1>
+            
+            <nav class="sub-nav">
+                <div class="logo">
+                    <span class="logo-icon">H</span> Helpful AI
+                </div>
+                <div class="nav-links">
+                    <a href="dashBoard.html">Dashboard</a>
+                    <a href="explore.html">Explore</a>
+                    <a href="#" class="active">Notifications</a>
+                </div>
+            </nav>
+        </header>
+
+        <!-- Notification Feed Section -->
+        <main class="notification-card">
+            <div class="card-header">
+                <p class="live-label">LIVE UPDATES</p>
+                <h2>Notification feed</h2>
+            </div>
+
+            <div class="feed-list">
+                <!-- Notification Item -->
+                <div class="notification-item unread">
+                    <div class="notif-content">
+                        <p class="notif-text">"Need help" request was received</p>
+                        <p class="notif-meta">Status • Just now</p>
+                    </div>
+                    <span class="status-tag">Unread</span>
+                </div>
+
+                <div class="notification-item unread">
+                    <div class="notif-content">
+                        <p class="notif-text">Ayesha offered help on "Need help"</p>
+                        <p class="notif-meta">Ayesha • 2 mins ago</p>
+                    </div>
+                    <span class="status-tag">Unread</span>
+                </div>
+
+                <div class="notification-item unread">
+                    <div class="notif-content">
+                        <p class="notif-text">Your request "Need help" is now live in the community feed</p>
+                        <p class="notif-meta">Request • 5 mins ago</p>
+                    </div>
+                    <span class="status-tag">Unread</span>
+                </div>
+
+                <div class="notification-item">
+                    <div class="notif-content">
+                        <p class="notif-text">New helper matched to your request: "Portfolio Review"</p>
+                        <p class="notif-meta">Match • 1 hour ago</p>
+                    </div>
+                    <span class="status-tag read">Read</span>
+                </div>
+
+                <div class="notification-item">
+                    <div class="notif-content">
+                        <p class="notif-text">AI Center detected rising demand for interview prep</p>
+                        <p class="notif-meta">Insight • Today</p>
+                    </div>
+                    <span class="status-tag read">Read</span>
+                </div>
+            </div>
+        </main>
+    </div>
+
+</body>
+</html>

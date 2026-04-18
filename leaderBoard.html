@@ -1,0 +1,207 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Advanced Leaderboard</title>
+
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+
+<style>
+body {
+  background: linear-gradient(to right, #efeae2, #f6f1ea);
+  font-family: 'Segoe UI', sans-serif;
+}
+
+/* NAVBAR */
+.navbar-custom {
+  background: rgba(255,255,255,0.6);
+  backdrop-filter: blur(10px);
+  border-radius: 50px;
+  padding: 10px 20px;
+}
+
+/* HERO */
+.hero {
+  background: linear-gradient(135deg, #1c2b2d, #2f3e3f);
+  color: white;
+  padding: 70px;
+  border-radius: 25px;
+  box-shadow: 0 20px 40px rgba(0,0,0,0.1);
+}
+
+.hero h1 {
+  font-size: 42px;
+  font-weight: 700;
+}
+
+/* CARDS */
+.section-box {
+  background: #ece6dc;
+  border-radius: 25px;
+  padding: 25px;
+  box-shadow: inset 0 0 10px rgba(0,0,0,0.03);
+}
+
+/* USER CARD */
+.user-card {
+  background: white;
+  border-radius: 20px;
+  padding: 15px 20px;
+  margin-bottom: 15px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  transition: 0.3s;
+}
+
+.user-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 10px 20px rgba(0,0,0,0.08);
+}
+
+.user-info {
+  display: flex;
+  align-items: center;
+}
+
+.avatar {
+  width: 48px;
+  height: 48px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: white;
+  font-weight: bold;
+  margin-right: 12px;
+}
+
+.avatar.dark { background: #2c3e50; }
+.avatar.orange { background: linear-gradient(135deg, #ff9a00, #ff6a00); }
+
+/* TEXT */
+.small-text {
+  color: gray;
+  font-size: 13px;
+}
+
+/* PROGRESS */
+.progress {
+  height: 8px;
+  border-radius: 20px;
+  background: #ddd;
+}
+
+.progress-bar {
+  background: linear-gradient(to right, #ff9a00, #1abc9c);
+  border-radius: 20px;
+}
+
+/* NAV LINKS */
+.nav-link {
+  color: #555;
+}
+
+.nav-link.active {
+  background: #dce7df;
+  border-radius: 20px;
+  padding: 5px 15px;
+}
+</style>
+
+</head>
+
+<body>
+
+<div class="container py-4">
+
+  <!-- NAVBAR -->
+  <div class="d-flex justify-content-between align-items-center navbar-custom mb-4">
+    <div class="d-flex align-items-center">
+      <div class="avatar dark">H</div>
+      <strong>HelpHub AI</strong>
+    </div>
+    <div>
+      <a class="nav-link d-inline" href="dashBoard.html">Dashboard</a>
+      <a class="nav-link d-inline" href="explore.html">Explore</a>
+      <a class="nav-link d-inline active">Leaderboard</a>
+    </div>
+  </div>
+
+  <!-- HERO -->
+  <div class="hero mb-5">
+    <h1>Recognize the people who keep the community moving.</h1>
+    <p>Trust score, contribution count, and badges create visible momentum.</p>
+  </div>
+
+  <!-- CONTENT -->
+  <div class="row g-4">
+
+    <!-- LEFT -->
+    <div class="col-md-6">
+      <div class="section-box">
+        <p class="text-success small-text">TOP HELPERS</p>
+        <h2>Rankings</h2>
+
+        <div class="user-card">
+          <div class="user-info">
+            <div class="avatar dark">HA</div>
+            <div>
+              <strong>#2 Hassan Ali</strong><br>
+              <span class="small-text">JavaScript, React</span>
+            </div>
+          </div>
+          <div class="text-end">
+            <strong>88%</strong><br>
+            <span class="small-text">24 contributions</span>
+          </div>
+        </div>
+
+        <div class="user-card">
+          <div class="user-info">
+            <div class="avatar orange">SN</div>
+            <div>
+              <strong>#3 Sara Noor</strong><br>
+              <span class="small-text">Python, Data Analysis</span>
+            </div>
+          </div>
+          <div class="text-end">
+            <strong>74%</strong><br>
+            <span class="small-text">11 contributions</span>
+          </div>
+        </div>
+
+      </div>
+    </div>
+
+    <!-- RIGHT -->
+    <div class="col-md-6">
+      <div class="section-box">
+        <p class="text-success small-text">BADGE SYSTEM</p>
+        <h2>Trust and achievement</h2>
+
+        <div class="mb-4">
+          <strong>Hassan Ali</strong>
+          <div class="small-text mb-1">Code Rescuer • Bug Hunter</div>
+          <div class="progress">
+            <div class="progress-bar" style="width: 85%"></div>
+          </div>
+        </div>
+
+        <div>
+          <strong>Sara Noor</strong>
+          <div class="small-text mb-1">Community Voice</div>
+          <div class="progress">
+            <div class="progress-bar" style="width: 65%"></div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+
+  </div>
+
+</div>
+
+</body>
+</html>

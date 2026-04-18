@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>HelpHub AI - Dashboard</title>
+    <link rel="stylesheet" href="dashBoard.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <nav class="navbar">
+        <div class="nav-left">
+            <div class="logo-icon">H</div>
+            <span class="logo-text">HelpHub AI</span>
+        </div>
+        <div class="nav-center">
+            <a href="#" class="active">Dashboard</a>
+            <a href="explore.html">Explore</a>
+            <a href="createReq.html">Create Request</a>
+            <a href="message.html">Messages</a>
+            <a href="profile.html">Profile</a>
+        </div>
+        <div class="nav-right">
+            <span class="notifications" style="cursor: pointer;" onclick="goToNotification()">Notifications</span>
+            <button class="ai-center-btn" onclick="goToOprnAi()">Open AI Center</button>
+        </div>
+    </nav>
+
+    <main class="container">
+        <header class="hero">
+            <p class="label">DASHBOARD</p>
+            <h1>Welcome back, Ayesha Khan.</h1>
+            <p class="subtitle">Your command center for requests, AI insights, helper momentum, and live community activity.</p>
+        </header>
+
+        <div class="stats-grid">
+            <div class="stat-card">
+                <p class="stat-label">TRUST SCORE</p>
+                <h2>92%</h2>
+                <p class="stat-desc">Driven by solved requests and consistent support.</p>
+            </div>
+            <div class="stat-card">
+                <p class="stat-label">HELPING</p>
+                <h2>2</h2>
+                <p class="stat-desc">Requests where you are currently listed as a helper.</p>
+            </div>
+            <div class="stat-card">
+                <p class="stat-label">OPEN REQUESTS</p>
+                <h2>2</h2>
+                <p class="stat-desc">Community requests currently active across the feed.</p>
+            </div>
+            <div class="stat-card">
+                <p class="stat-label">AI PULSE</p>
+                <h2>1 trends</h2>
+                <p class="stat-desc">Trend count detected in the latest request activity.</p>
+            </div>
+        </div>
+
+        <div class="main-content">
+            <div class="left-col">
+                <div class="section-header">
+                    <h2>What the community needs right now</h2>
+                    <button class="feed-btn">Go to feed</button>
+                </div>
+
+                <div class="request-card">
+                    <div class="tags">
+                        <span class="tag web-tag">Web Development</span>
+                        <span class="tag high-tag">High</span>
+                        <span class="tag open-tag">Open</span>
+                    </div>
+                    <h3>Need help making my portfolio responsive before demo day</h3>
+                    <p>My HTML/CSS portfolio breaks on tablets and I need layout guidance before tomorrow evening.</p>
+                    <div class="skills">
+                        <span>HTML/CSS</span> <span>Responsive</span> <span>Portfolio</span>
+                    </div>
+                    <div class="card-footer">
+                        <div class="user-info">
+                            <strong>Sara Noor</strong>
+                            <span>Karachi • 1 helper interested</span>
+                        </div>
+                        <button class="details-btn">Open details</button>
+                    </div>
+                </div>
+
+                <div class="request-card">
+                    <div class="tags">
+                        <span class="tag design-tag">Design</span>
+                        <span class="tag med-tag">Medium</span>
+                        <span class="tag open-tag">Open</span>
+                    </div>
+                    <h3>Looking for Figma feedback on a volunteer event poster</h3>
+                    <p>I have a draft poster for a campus community event and want sharper hierarchy, spacing, and CTA copy.</p>
+                    <div class="skills">
+                        <span>Figma</span> <span>Poster</span> <span>Design Review</span>
+                    </div>
+                    <div class="card-footer">
+                        <div class="user-info">
+                            <strong>Ayesha Khan</strong>
+                            <span>Lahore • 1 helper interested</span>
+                        </div>
+                        <button class="details-btn">Open details</button>
+                    </div>
+                </div>
+            </div>
+
+            <div class="right-col">
+                <div class="side-card ai-insights">
+                    <p class="label">AI INSIGHTS</p>
+                    <h3>Suggested actions for you</h3>
+                    <div class="insight-row">
+                        <span>Most requested category</span>
+                        <strong>Web Development</strong>
+                    </div>
+                    <div class="insight-row">
+                        <span>Your strongest trust driver</span>
+                        <strong>Design Ally</strong>
+                    </div>
+                    <div class="insight-row">
+                        <span>AI says you can mentor in</span>
+                        <strong>HTML/CSS, UI/UX, Career Guidance, Figma</strong>
+                    </div>
+                </div>
+
+                <div class="side-card notifications-box">
+                    <p class="label">NOTIFICATIONS</p>
+                    <h3>Latest updates</h3>
+                    <div class="notif-item">
+                        <p>New helper matched to your responsive portfolio request</p>
+                        <span class="notif-meta">Match • 12 min ago</span>
+                        <span class="unread-badge">Unread</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <script>
+        function goToNotification(){
+            window.location.href = 'notification.html';
+        }
+        function goToOprnAi(){
+            window.location.href = 'aiCenter.html';
+        }
+    </script>
+
+</body>
+</html>

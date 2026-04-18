@@ -1,0 +1,84 @@
+body {
+    background-color: #f7f3e9; /* Background cream color */
+    font-family: 'Inter', sans-serif;
+    color: #1a1a1a;
+}
+
+/* Navbar */
+.logo-box {
+    background: #00897b;
+    color: white;
+    width: 35px;
+    height: 35px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 8px;
+    font-weight: bold;
+}
+
+.active-pill {
+    background: #d1dbd4;
+    padding: 8px 20px;
+    border-radius: 20px;
+    text-decoration: none;
+    color: #1a1a1a !important;
+}
+
+.nav-link {
+    color: #555;
+    font-weight: 500;
+}
+
+/* Header Card */
+.profile-header-card {
+    background-color: #24292e; /* Dark slate color */
+    color: white;
+    border-radius: 24px;
+}
+
+/* Content Cards */
+.content-card {
+    background: white;
+    border-radius: 24px;
+    border: none;
+}
+
+/* Badges & Skills */
+.badge-skill {
+    background: #e0f2f1;
+    color: #00695c;
+    padding: 8px 16px;
+    border-radius: 20px;
+    font-size: 0.9rem;
+    border: 1px solid #b2dfdb;
+}
+
+.badge-custom {
+    background: #e8f5e9;
+    color: #2e7d32;
+    padding: 8px 16px;
+    border-radius: 20px;
+    font-size: 0.9rem;
+}
+
+/* Form Styles */
+.custom-input {
+    background-color: #fafafa;
+    border: 1px solid #eee;
+    border-radius: 12px;
+    padding: 12px;
+}
+
+.btn-save {
+    background-color: #00897b;
+    color: white;
+    border-radius: 15px;
+    font-weight: 600;
+    transition: 0.3s;
+}
+
+.btn-save:hover {
+    background-color: #00695c;
+    color: white;
+}

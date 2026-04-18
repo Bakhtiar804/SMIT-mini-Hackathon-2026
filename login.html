@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>HelpHub AI - Login</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <nav class="navbar">
+        <div class="logo-section">
+            <div class="logo-box">H</div>
+            <span class="brand-name">Helphub AI</span>
+        </div>
+        <div class="nav-links">
+            <a href="#">Home</a>
+            <a href="#">Explore</a>
+            <a href="#">Leaderboard</a>
+        </div>
+    </nav>
+
+    <main class="container">
+        <div class="auth-card-wrapper">
+            <section class="info-card">
+                <p class="subtitle">COMMUNITY ACCESS</p>
+                <h1>Enter the support network.</h1>
+                <p class="description">
+                    Choose a demo identity, set your role, and jump into a multi-page product flow designed for asking, offering, and tracking help with a premium interface.
+                </p>
+                <ul class="features-list">
+                    <li>Role-based entry for Need Help, Can Help, or Both</li>
+                    <li>Direct path into dashboard, requests, AI Center, and community feed</li>
+                    <li>Persistent demo session powered by LocalStorage</li>
+                </ul>
+            </section>
+
+            <section class="form-card">
+                <p class="subtitle-teal">LOGIN / SIGNUP</p>
+                <h2>Authenticate your community profile</h2>
+                
+                <form id="loginForm">
+                    <div class="form-group">
+                        <label>Select demo user</label>
+                        <select id="userSelect">
+                            <option>Ayesha Khan</option>
+                            <option>John Doe</option>
+                        </select>
+                    </div>
+
+                    <div class="form-group">
+                        <label>Role selection</label>
+                        <select id="roleSelect">
+                            <option>Both</option>
+                            <option>Need Help</option>
+                            <option>Can Help</option>
+                        </select>
+                    </div>
+
+                    <div class="input-row">
+                        <div class="form-group">
+                            <label>Email</label>
+                            <input type="email" value="community@helphub.ai" disabled>
+                        </div>
+                        <div class="form-group">
+                            <label>Password</label>
+                            <input type="password" value="********" disabled>
+                        </div>
+                    </div>
+
+                    <button type="submit" class="btn-primary" onclick="goToDashboard()"  >Continue to dashboard</button>
+                </form>
+            </section>
+        </div>
+    </main>
+
+    <script>
+        function goToDashboard(){
+            window.location.href = 'dashboard.html';
+        }
+    </script>
+
+    <script src="script.js"></script>
+</body>
+</html>

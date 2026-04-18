@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>HelpHub AI - Messages</title>
+    <link rel="stylesheet" href="message.css">
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <nav class="navbar">
+        <div class="logo-section">
+            <div class="logo-box">H</div>
+            <span class="logo-name">HelpHub AI</span>
+        </div>
+        <div class="nav-links">
+            <a href="dashboard.html">Dashboard</a>
+            <a href="explore.html">Explore</a>
+            <a href="#" class="active-nav">Messages</a>
+        </div>
+    </nav>
+
+    <div class="wrapper">
+        <div class="header-card">
+            <span class="top-label">INTERACTION / MESSAGING</span>
+            <h1>Keep support moving through direct communication.</h1>
+            <p class="sub-text">Basic messaging gives helpers and requesters a clear follow-up path once a match happens.</p>
+        </div>
+
+        <div class="content-grid">
+            
+            <div class="stream-panel">
+                <span class="panel-label">CONVERSATION STREAM</span>
+                <h2>Recent messages</h2>
+                
+                <div class="message-list" id="messageList">
+                    <div class="msg-item">
+                        <div class="msg-info">
+                            <h3>Ayesha Khan &rarr; Sara Noor</h3>
+                            <p>I checked your portfolio request. Share the breakpoint screenshots and I can suggest fixes.</p>
+                        </div>
+                        <span class="msg-time">09:45 AM</span>
+                    </div>
+
+                    <div class="msg-item">
+                        <div class="msg-info">
+                            <h3>Hassan Ali &rarr; Ayesha Khan</h3>
+                            <p>Your event poster concept is solid. I would tighten the CTA and reduce the background texture.</p>
+                        </div>
+                        <span class="msg-time">11:10 AM</span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="send-panel">
+                <span class="panel-label">SEND MESSAGE</span>
+                <h2>Start a conversation</h2>
+                
+                <form id="msgForm">
+                    <div class="input-group">
+                        <label>To</label>
+                        <select>
+                            <option>Ayesha Khan</option>
+                            <option>Sara Noor</option>
+                            <option>Hassan Ali</option>
+                        </select>
+                    </div>
+
+                    <div class="input-group">
+                        <label>Message</label>
+                        <textarea placeholder="Share support details, ask for files, or suggest next steps."></textarea>
+                    </div>
+
+                    <button type="submit" class="send-btn">Send</button>
+                </form>
+            </div>
+        </div>
+    </div>
+
+</body>
+</html>

@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AI Center Dashboard</title>
+    <link rel="stylesheet" href="aiCenter.css">
+</head>
+<body>
+
+    <div class="main-canvas">
+        <!-- Hero Black Card -->
+        <header class="black-card">
+            <div class="card-content">
+                <span class="top-label">AI CENTER</span>
+                <h1>See what the platform intelligence is noticing.</h1>
+                <p>AI insights summarize data and trends to help prioritize responses and request recommendations.</p>
+            </div>
+        </header>
+
+        <!-- Navbar Area -->
+        <nav class="inner-nav">
+            <div class="nav-left">
+                <div class="user-pill"><span class="avatar">R</span> Reptilia AI</div>
+            </div>
+            <div class="nav-right">
+                <a href="dashBoard.html">Dashboard</a>
+                <a href="createReq.html">Create Request</a>
+                <a href="#" class="active-tab">AI Center</a>
+            </div>
+        </nav>
+
+        <!-- Top Grid Cards -->
+        <div class="stats-container">
+            <div class="grid-card active-card">
+                <span class="card-tag">TRENDING</span>
+                <h3>Web Development</h3>
+                <p>Most common topic from the recent active community requests.</p>
+            </div>
+            <div class="grid-card">
+                <span class="card-tag">URGENCY WATCH</span>
+                <h3 class="big-num">2</h3>
+                <p>Requests identify bigger urgency by the urgency detector.</p>
+            </div>
+            <div class="grid-card">
+                <span class="card-tag">MENTOR POOL</span>
+                <h3 class="big-num">2</h3>
+                <p>Trusted helpers with high response history and contributions goals.</p>
+            </div>
+        </div>
+
+        <!-- Recommendation Section -->
+        <section class="recommendation-area">
+            <span class="section-tag">RECOMMENDATIONS</span>
+            <h2>Requests needing attention</h2>
+
+            <div class="request-item">
+                <div class="item-header">Need help</div>
+                <p>A summary of the development and work with high priority. Needs attention with relevant expertise.</p>
+                <div class="pill-row">
+                    <span class="pill">Web Development</span>
+                    <span class="pill priority">High</span>
+                </div>
+            </div>
+
+            <div class="request-item">
+                <div class="item-header">Need help making my portfolio responsive before demo day</div>
+                <p>Responsive layout issues and short deadline. Best helpers and mentors available with CSS skills and media queries.</p>
+                <div class="pill-row">
+                    <span class="pill">Web Development</span>
+                    <span class="pill priority">High</span>
+                </div>
+            </div>
+
+            <div class="request-item">
+                <div class="item-header">Looking for Figma feedback on a volunteer event poster</div>
+                <p>A visual design of our requests where feed on white space, spacing, and messaging would create the most value.</p>
+                <div class="pill-row">
+                    <span class="pill">Design</span>
+                    <span class="pill">Medium</span>
+                </div>
+            </div>
+        </section>
+    </div>
+
+</body>
+</html>
